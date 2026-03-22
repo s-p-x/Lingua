@@ -101,7 +101,7 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     if is_new:
         text = (
             f"🏛️ *Salve, {name}!*\n\n"
-            "Welcome to *Via Latina* — your Latin learning companion.\n\n"
+            "Welcome to *Lingua* — your Latin learning companion.\n\n"
             "You're a newcomer to ancient Rome. You understand nothing. "
             "But Rome is patient.\n\n"
             "Every lesson is a *scene from Roman life* — market, forum, home, temple. "
@@ -517,7 +517,7 @@ async def stats(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
 async def help_cmd(update: Update, context: ContextTypes.DEFAULT_TYPE):
     text = (
-        "🏛️ *Via Latina — Commands*\n\n"
+        "🏛️ *Lingua — Commands*\n\n"
         "/start — Main menu\n"
         "/learn — Start or continue a lesson\n"
         "/drill — Quick vocab drill\n"
@@ -807,7 +807,7 @@ def main():
     # Text answers
     app.add_handler(MessageHandler(filters.TEXT & ~filters.COMMAND, handle_message))
 
-    log.info("🏛️ Via Latina bot starting...")
+    log.info("🏛️ Lingua bot starting...")
     app.run_polling(allowed_updates=Update.ALL_TYPES)
 
 

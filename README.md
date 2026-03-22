@@ -1,4 +1,4 @@
-# 🏛️ Via Latina — Latin Learning Telegram Bot
+# 🏛️ Lingua — Latin Learning Telegram Bot
 
 A story-based Latin learning bot built on comprehensible input, spaced repetition, and adaptive recall. Integrated with OpenClaw as a registered skill.
 
@@ -222,10 +222,10 @@ For a VPS deployment:
 
 ```bash
 # systemd service (recommended)
-# Create /etc/systemd/system/via-latina.service:
+# Create /etc/systemd/system/lingua.service:
 
 [Unit]
-Description=Via Latina Telegram Bot
+Description=Lingua Telegram Bot
 After=network.target
 
 [Service]
@@ -240,9 +240,9 @@ WantedBy=multi-user.target
 ```
 
 ```bash
-sudo systemctl enable via-latina
-sudo systemctl start via-latina
-sudo journalctl -u via-latina -f
+sudo systemctl enable lingua
+sudo systemctl start lingua
+sudo journalctl -u lingua -f
 ```
 
 ---
