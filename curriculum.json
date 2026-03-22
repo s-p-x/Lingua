@@ -1,0 +1,267 @@
+{
+  "meta": {
+    "language": "Latin",
+    "version": "1.0",
+    "description": "Comprehensible input curriculum for Latin, story-based, frequency-first"
+  },
+  "xp_thresholds": [0, 100, 250, 500, 900, 1400, 2000, 2800, 3800, 5000],
+  "boss_review_every_n_lessons": 5,
+  "srs_intervals_days": [0, 1, 3, 7, 14, 30],
+  "story_settings": [
+    "Roman market (forum boarium)",
+    "family home (domus)",
+    "Roman forum (forum Romanum)",
+    "school (ludus)",
+    "temple (templum)",
+    "army camp (castra)",
+    "road (via Appia)",
+    "dinner party (convivium)",
+    "baths (thermae)",
+    "senate house (curia)",
+    "port (portus)",
+    "farm (villa rustica)"
+  ],
+  "levels": [
+    {
+      "level": 1,
+      "title": "Tiro — The Newcomer",
+      "description": "You arrive in Rome. You understand nothing. You learn to survive.",
+      "lessons": [
+        {
+          "id": "L1-1",
+          "title": "Salve! Greetings",
+          "scene": "Roman market (forum boarium)",
+          "grammar_focus": "present tense sum/es/est + basic nominative",
+          "grammar_explanation": "The verb 'to be' in Latin: sum (I am), es (you are), est (he/she/it is). Nouns in the nominative case are the subject — the one doing the action.",
+          "vocab": [
+            {"latin": "salve", "english": "hello (to one person)", "frequency": 1},
+            {"latin": "vale", "english": "goodbye", "frequency": 1},
+            {"latin": "sum", "english": "I am", "frequency": 1},
+            {"latin": "es", "english": "you are", "frequency": 1},
+            {"latin": "est", "english": "he/she/it is", "frequency": 1},
+            {"latin": "puer", "english": "boy", "frequency": 1},
+            {"latin": "puella", "english": "girl", "frequency": 1},
+            {"latin": "vir", "english": "man", "frequency": 1},
+            {"latin": "femina", "english": "woman", "frequency": 1},
+            {"latin": "Roma", "english": "Rome", "frequency": 1}
+          ],
+          "unlock_message": "You've arrived in Rome. 10 words unlocked!"
+        },
+        {
+          "id": "L1-2",
+          "title": "Quid est? What is this?",
+          "scene": "family home (domus)",
+          "grammar_focus": "accusative case (direct object)",
+          "grammar_explanation": "In Latin, the direct object — the thing being acted on — takes the accusative case. For most nouns, add -m or change the ending. 'Puella' (subject) becomes 'puellam' (object). This lets Latin have flexible word order.",
+          "vocab": [
+            {"latin": "hoc", "english": "this", "frequency": 1},
+            {"latin": "quid", "english": "what?", "frequency": 1},
+            {"latin": "video", "english": "I see", "frequency": 1},
+            {"latin": "habeo", "english": "I have", "frequency": 1},
+            {"latin": "do", "english": "I give", "frequency": 1},
+            {"latin": "aqua", "english": "water", "frequency": 1},
+            {"latin": "panis", "english": "bread", "frequency": 1},
+            {"latin": "casa", "english": "house/cottage", "frequency": 1},
+            {"latin": "mensa", "english": "table", "frequency": 1},
+            {"latin": "liber", "english": "book", "frequency": 1}
+          ],
+          "unlock_message": "You can see and name things. 10 more words unlocked!"
+        },
+        {
+          "id": "L1-3",
+          "title": "Ubi est? Where is it?",
+          "scene": "Roman forum (forum Romanum)",
+          "grammar_focus": "ablative of place (in + ablative)",
+          "grammar_explanation": "To say WHERE something is, Latin uses 'in' + the ablative case. 'In foro' means 'in the forum'. The ablative often ends in -o or -a (changed from -a to -a... watch the length). Think of it as the 'location and separation' case.",
+          "vocab": [
+            {"latin": "in", "english": "in / on", "frequency": 1},
+            {"latin": "ubi", "english": "where?", "frequency": 1},
+            {"latin": "forum", "english": "forum / public square", "frequency": 1},
+            {"latin": "via", "english": "road / street", "frequency": 1},
+            {"latin": "templum", "english": "temple", "frequency": 1},
+            {"latin": "stat", "english": "stands / is standing", "frequency": 1},
+            {"latin": "ambulat", "english": "walks", "frequency": 1},
+            {"latin": "sedet", "english": "sits", "frequency": 1},
+            {"latin": "magna", "english": "large (f)", "frequency": 1},
+            {"latin": "parva", "english": "small (f)", "frequency": 1}
+          ],
+          "unlock_message": "You can navigate Rome! 10 words unlocked!"
+        },
+        {
+          "id": "L1-4",
+          "title": "Quid facis? What are you doing?",
+          "scene": "school (ludus)",
+          "grammar_focus": "present tense -are verbs (1st conjugation)",
+          "grammar_explanation": "Most Latin verbs follow patterns called conjugations. First conjugation verbs end in -are (e.g. amare, to love). Drop the -re, and add: -o (I), -s (you), -t (he/she), -mus (we), -tis (you all), -nt (they). So amo, amas, amat...",
+          "vocab": [
+            {"latin": "amo", "english": "I love", "frequency": 1},
+            {"latin": "laboro", "english": "I work", "frequency": 1},
+            {"latin": "laudo", "english": "I praise", "frequency": 1},
+            {"latin": "voco", "english": "I call", "frequency": 1},
+            {"latin": "porto", "english": "I carry", "frequency": 1},
+            {"latin": "scribo", "english": "I write", "frequency": 1},
+            {"latin": "lego", "english": "I read", "frequency": 1},
+            {"latin": "audio", "english": "I hear", "frequency": 1},
+            {"latin": "discipulus", "english": "student (m)", "frequency": 1},
+            {"latin": "magister", "english": "teacher", "frequency": 1}
+          ],
+          "unlock_message": "You can describe actions. 10 words unlocked!"
+        },
+        {
+          "id": "L1-5",
+          "title": "BOSS: Tiro Review",
+          "scene": "Roman market (forum boarium)",
+          "grammar_focus": "review: nominative, accusative, ablative + present tense",
+          "grammar_explanation": "Boss review — all patterns from lessons 1–4 will appear. Read carefully, trust your instincts.",
+          "vocab": [],
+          "is_boss": true,
+          "unlock_message": "You survived your first week in Rome. Level 2 unlocked!"
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "title": "Hospes — The Guest",
+      "description": "You can get around. Now you need to understand people.",
+      "lessons": [
+        {
+          "id": "L2-1",
+          "title": "Meus et tuus — Mine and yours",
+          "scene": "family home (domus)",
+          "grammar_focus": "possessive adjectives + adjective agreement",
+          "grammar_explanation": "Latin adjectives must agree with the noun they describe in gender, number, and case. 'Meus puer' (my boy) but 'mea puella' (my girl) — the adjective changes ending to match. This is adjective agreement, and it's one of Latin's most useful features.",
+          "vocab": [
+            {"latin": "meus", "english": "my (m)", "frequency": 2},
+            {"latin": "mea", "english": "my (f)", "frequency": 2},
+            {"latin": "tuus", "english": "your (m)", "frequency": 2},
+            {"latin": "tua", "english": "your (f)", "frequency": 2},
+            {"latin": "bonus", "english": "good (m)", "frequency": 2},
+            {"latin": "bona", "english": "good (f)", "frequency": 2},
+            {"latin": "malus", "english": "bad (m)", "frequency": 2},
+            {"latin": "magnus", "english": "great / large (m)", "frequency": 2},
+            {"latin": "parvus", "english": "small (m)", "frequency": 2},
+            {"latin": "novus", "english": "new (m)", "frequency": 2}
+          ],
+          "unlock_message": "10 adjectives unlocked. Rome looks different now."
+        },
+        {
+          "id": "L2-2",
+          "title": "Ad forum — To the forum",
+          "scene": "Roman forum (forum Romanum)",
+          "grammar_focus": "accusative of motion (ad + accusative)",
+          "grammar_explanation": "To express MOVEMENT TOWARD somewhere, Latin uses 'ad' + accusative. 'Ad forum ambulo' — I walk to the forum. Compare with 'in foro' (in the forum, stationary). Motion = accusative, location = ablative.",
+          "vocab": [
+            {"latin": "ad", "english": "to / toward", "frequency": 2},
+            {"latin": "ex", "english": "out of / from", "frequency": 2},
+            {"latin": "per", "english": "through", "frequency": 2},
+            {"latin": "cum", "english": "with", "frequency": 2},
+            {"latin": "et", "english": "and", "frequency": 2},
+            {"latin": "sed", "english": "but", "frequency": 2},
+            {"latin": "non", "english": "not", "frequency": 2},
+            {"latin": "iam", "english": "now / already", "frequency": 2},
+            {"latin": "semper", "english": "always", "frequency": 2},
+            {"latin": "numquam", "english": "never", "frequency": 2}
+          ],
+          "unlock_message": "Prepositions and adverbs — your Latin flows more naturally now!"
+        },
+        {
+          "id": "L2-3",
+          "title": "Nomen meum est — My name is",
+          "scene": "baths (thermae)",
+          "grammar_focus": "dative case (indirect object)",
+          "grammar_explanation": "The dative case marks the indirect object — the person FOR WHOM or TO WHOM something is done. 'Do librum puero' — I give a book TO THE BOY. 'Puero' is dative. Most dative singulars end in -o (2nd decl.) or -ae (1st decl.).",
+          "vocab": [
+            {"latin": "nomen", "english": "name", "frequency": 2},
+            {"latin": "mihi", "english": "to me / for me", "frequency": 2},
+            {"latin": "tibi", "english": "to you / for you", "frequency": 2},
+            {"latin": "dico", "english": "I say / I tell", "frequency": 2},
+            {"latin": "respondeo", "english": "I respond / answer", "frequency": 2},
+            {"latin": "peto", "english": "I seek / ask for", "frequency": 2},
+            {"latin": "amicus", "english": "friend (m)", "frequency": 2},
+            {"latin": "amica", "english": "friend (f)", "frequency": 2},
+            {"latin": "servus", "english": "slave / servant", "frequency": 2},
+            {"latin": "dominus", "english": "master / lord", "frequency": 2}
+          ],
+          "unlock_message": "You can have a conversation! 10 words unlocked."
+        },
+        {
+          "id": "L2-4",
+          "title": "Quid accidit? — What happened?",
+          "scene": "Roman forum (forum Romanum)",
+          "grammar_focus": "perfect tense (completed past actions)",
+          "grammar_explanation": "The perfect tense describes something fully completed. Latin forms it by adding -vi, -visti, -vit, -vimus, -vistis, -verunt to the verb stem. 'Amavi' = I loved / I have loved. It's one clean tense for both English past uses.",
+          "vocab": [
+            {"latin": "veni", "english": "I came", "frequency": 2},
+            {"latin": "vidi", "english": "I saw", "frequency": 2},
+            {"latin": "feci", "english": "I did / made", "frequency": 2},
+            {"latin": "dixi", "english": "I said", "frequency": 2},
+            {"latin": "audivi", "english": "I heard", "frequency": 2},
+            {"latin": "scripsi", "english": "I wrote", "frequency": 2},
+            {"latin": "heri", "english": "yesterday", "frequency": 2},
+            {"latin": "hodie", "english": "today", "frequency": 2},
+            {"latin": "cras", "english": "tomorrow", "frequency": 2},
+            {"latin": "nunc", "english": "now", "frequency": 2}
+          ],
+          "unlock_message": "You can talk about the past. 10 words unlocked!"
+        },
+        {
+          "id": "L2-5",
+          "title": "BOSS: Hospes Review",
+          "scene": "dinner party (convivium)",
+          "grammar_focus": "review: adjective agreement, prepositions, dative, perfect tense",
+          "grammar_explanation": "Boss review — all patterns from lessons 2-1 through 2-4 will be tested. You've earned your place at the dinner table.",
+          "vocab": [],
+          "is_boss": true,
+          "unlock_message": "You've become a proper guest in Rome. Level 3 unlocked!"
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "title": "Civis — The Citizen",
+      "description": "You belong here. Now think like a Roman.",
+      "lessons": [
+        {
+          "id": "L3-1",
+          "title": "Si hoc facis — If you do this",
+          "scene": "senate house (curia)",
+          "grammar_focus": "subjunctive mood (basic introduction)",
+          "grammar_explanation": "The subjunctive expresses doubt, possibility, wishes, and hypotheticals — things that aren't flat facts. 'Si hoc facias...' (if you should do this...). It's the mood of Roman rhetoric and philosophy. Don't panic — you'll feel it before you fully analyse it.",
+          "vocab": [
+            {"latin": "si", "english": "if", "frequency": 3},
+            {"latin": "nisi", "english": "unless / if not", "frequency": 3},
+            {"latin": "fortasse", "english": "perhaps", "frequency": 3},
+            {"latin": "volo", "english": "I want / I wish", "frequency": 3},
+            {"latin": "nolo", "english": "I don't want", "frequency": 3},
+            {"latin": "possum", "english": "I am able / I can", "frequency": 3},
+            {"latin": "debeo", "english": "I ought / I must", "frequency": 3},
+            {"latin": "timeo", "english": "I fear", "frequency": 3},
+            {"latin": "spero", "english": "I hope", "frequency": 3},
+            {"latin": "credo", "english": "I believe / trust", "frequency": 3}
+          ],
+          "unlock_message": "You're thinking in Latin now. 10 words unlocked!"
+        },
+        {
+          "id": "L3-2",
+          "title": "Cum hoc factum esset — When this had happened",
+          "scene": "army camp (castra)",
+          "grammar_focus": "ablative absolute",
+          "grammar_explanation": "The ablative absolute is a powerful Latin construction: a self-contained phrase in the ablative that sets the scene for the main clause. 'Hostibus victis, milites domum redierunt' — With the enemies defeated, the soldiers returned home. It compresses what English needs a full clause for.",
+          "vocab": [
+            {"latin": "miles", "english": "soldier", "frequency": 3},
+            {"latin": "hostis", "english": "enemy", "frequency": 3},
+            {"latin": "dux", "english": "leader / general", "frequency": 3},
+            {"latin": "bellum", "english": "war", "frequency": 3},
+            {"latin": "pax", "english": "peace", "frequency": 3},
+            {"latin": "victoria", "english": "victory", "frequency": 3},
+            {"latin": "castra", "english": "camp (pl.)", "frequency": 3},
+            {"latin": "iter", "english": "journey / march", "frequency": 3},
+            {"latin": "pugna", "english": "fight / battle", "frequency": 3},
+            {"latin": "gloria", "english": "glory / fame", "frequency": 3}
+          ],
+          "unlock_message": "The ablative absolute is yours. 10 words unlocked!"
+        }
+      ]
+    }
+  ]
+}
